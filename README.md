@@ -1,2 +1,2 @@
 # artwork
-Offical artwork of deguOS
+Artwork for DEGUOS
